@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RiskScreening.Api/RiskScreening.Api.csproj" />
+  <Project Path="RiskScreening.Application/RiskScreening.Application.csproj" />
+  <Project Path="RiskScreening.Infrastructure/RiskScreening.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\bin\Debug\net10.0\RiskScreening.Application.deps.json
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\bin\Debug\net10.0\RiskScreening.Application.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\bin\Debug\net10.0\RiskScreening.Application.pdb
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.AssemblyInfoInputs.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.AssemblyInfo.cs
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.csproj.CoreCompileInputs.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\refint\RiskScreening.Application.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\RiskScreening.Application.pdb
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Application\obj\Debug\net10.0\ref\RiskScreening.Application.dll

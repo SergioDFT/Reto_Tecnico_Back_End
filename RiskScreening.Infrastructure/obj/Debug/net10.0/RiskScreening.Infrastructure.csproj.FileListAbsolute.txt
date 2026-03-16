@@ -1,0 +1,17 @@
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Infrastructure.deps.json
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Infrastructure.runtimeconfig.json
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Infrastructure.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Infrastructure.pdb
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Application.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\bin\Debug\net10.0\RiskScreening.Application.pdb
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.AssemblyInfo.cs
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScre.8DEABEF0.Up2Date
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\refint\RiskScreening.Infrastructure.dll
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.pdb
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\RiskScreening.Infrastructure.genruntimeconfig.cache
+C:\Users\Sergio\source\repos\RiskScreeningSolution\RiskScreening.Infrastructure\obj\Debug\net10.0\ref\RiskScreening.Infrastructure.dll

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\controllers\\screeningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\controllers\\screeningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\security\\apikeyauthenticationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\security\\apikeyauthenticationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.api\\security\\apikeyauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20A0A9-E05C-116E-51F6-28EE8724DF8B}|RiskScreening.Api\\RiskScreening.Api.csproj|solutionrelative:riskscreening.api\\security\\apikeyauthenticationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.infrastructure\\services\\screeningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|solutionrelative:riskscreening.infrastructure\\services\\screeningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.infrastructure\\scraping\\helpers\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|solutionrelative:riskscreening.infrastructure\\scraping\\helpers\\htmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE749E61-DD66-9B62-D3D2-80B66D653872}|RiskScreening.Application\\RiskScreening.Application.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.application\\dtos\\screeningdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE749E61-DD66-9B62-D3D2-80B66D653872}|RiskScreening.Application\\RiskScreening.Application.csproj|solutionrelative:riskscreening.application\\dtos\\screeningdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.infrastructure\\data\\entities\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|solutionrelative:riskscreening.infrastructure\\data\\entities\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|c:\\users\\sergio\\source\\repos\\riskscreeningsolution\\riskscreening.infrastructure\\services\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FED014C9-A37B-2F47-064E-E1421664FFFD}|RiskScreening.Infrastructure\\RiskScreening.Infrastructure.csproj|solutionrelative:riskscreening.infrastructure\\services\\providerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\appsettings.Development.json",
+              "RelativeToolTip": "RiskScreening.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T03:55:49.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\appsettings.json",
+              "RelativeToolTip": "RiskScreening.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T03:42:31.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiKeyAuthenticationHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Security\\ApiKeyAuthenticationHandler.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\Security\\ApiKeyAuthenticationHandler.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Security\\ApiKeyAuthenticationHandler.cs",
+              "RelativeToolTip": "RiskScreening.Api\\Security\\ApiKeyAuthenticationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:41:58.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiKeyAuthenticationOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Security\\ApiKeyAuthenticationOptions.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\Security\\ApiKeyAuthenticationOptions.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Security\\ApiKeyAuthenticationOptions.cs",
+              "RelativeToolTip": "RiskScreening.Api\\Security\\ApiKeyAuthenticationOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T03:41:57.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScreeningController.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Controllers\\ScreeningController.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\Controllers\\ScreeningController.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Controllers\\ScreeningController.cs",
+              "RelativeToolTip": "RiskScreening.Api\\Controllers\\ScreeningController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:50:04.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Api\\Program.cs",
+              "RelativeToolTip": "RiskScreening.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:37:32.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScreeningService.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Services\\ScreeningService.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Infrastructure\\Services\\ScreeningService.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Services\\ScreeningService.cs",
+              "RelativeToolTip": "RiskScreening.Infrastructure\\Services\\ScreeningService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:37:10.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HtmlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Scraping\\Helpers\\HtmlHelper.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Infrastructure\\Scraping\\Helpers\\HtmlHelper.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Scraping\\Helpers\\HtmlHelper.cs",
+              "RelativeToolTip": "RiskScreening.Infrastructure\\Scraping\\Helpers\\HtmlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:36:25.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ScreeningDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Application\\DTOs\\ScreeningDtos.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Application\\DTOs\\ScreeningDtos.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Application\\DTOs\\ScreeningDtos.cs",
+              "RelativeToolTip": "RiskScreening.Application\\DTOs\\ScreeningDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:17:01.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Provider.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Data\\Entities\\Provider.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Infrastructure\\Data\\Entities\\Provider.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Data\\Entities\\Provider.cs",
+              "RelativeToolTip": "RiskScreening.Infrastructure\\Data\\Entities\\Provider.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:09:23.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProviderService.cs",
+              "DocumentMoniker": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Services\\ProviderService.cs",
+              "RelativeDocumentMoniker": "RiskScreening.Infrastructure\\Services\\ProviderService.cs",
+              "ToolTip": "C:\\Users\\Sergio\\source\\repos\\RiskScreeningSolution\\RiskScreening.Infrastructure\\Services\\ProviderService.cs",
+              "RelativeToolTip": "RiskScreening.Infrastructure\\Services\\ProviderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:55:07.668Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
