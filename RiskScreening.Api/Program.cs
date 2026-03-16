@@ -44,7 +44,7 @@ builder.Services.AddCors(options =>
         policy
             .WithOrigins(
                 "http://localhost:5173",
-                "https://TU_STATIC_WEB_APP.azurestaticapps.net"
+                "https://red-meadow-04fb10010.2.azurestaticapps.net/"
             )
             .AllowAnyHeader()
             .AllowAnyMethod();
